@@ -24,6 +24,28 @@
   },
   "projects": [
     {
+      "id": 4,
+      "title": "Aurum — Personal Finance App",
+      "description": "Built a personal finance app to track expenses, income, budgets, savings goals and recurring payments, with reports and charts. Ships as a PWA and an Android app (Capacitor) with push notifications and biometric login, plus a Gmail add-on that reads bank transaction emails and records them automatically.",
+      "technologies": ["Next.js", "TypeScript", "Supabase", "Redux", "Capacitor"],
+      "link": "https://aurum.leineralvarado.dev",
+      "github": "https://github.com/Leiner117/Aurum",
+      "status": "active",
+      "images": [],
+      "logo": ""
+    },
+    {
+      "id": 5,
+      "title": "VaneTours — Tour Operator Website",
+      "description": "Developed a bilingual (ES/EN) website for a tour operator, with a tour catalog, gallery and FAQ, plus an admin panel to manage tours, content and images. Built mobile-first with a focus on SEO (sitemap, metadata, semantic HTML).",
+      "technologies": ["Next.js", "TypeScript", "Supabase", "Redux", "Tailwind"],
+      "link": "https://www.vanetours.com",
+      "github": "",
+      "status": "active",
+      "images": [],
+      "logo": ""
+    },
+    {
       "id": 1,
       "title": "Tourism Company Website",
       "description": "Developed a responsive website for a tourism company using Next.js, TypeScript, and Firebase, focusing on SEO optimization and performance.",

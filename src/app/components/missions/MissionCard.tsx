@@ -110,18 +110,20 @@ const MissionCard: React.FC<MissionCardProps> = ({ project, index, connected = f
 
         {/* Footer */}
         <div className="flex items-center justify-between">
-          <a
-            href={project.github}
-            target="_blank"
-            rel="noreferrer"
-            onClick={stopPropagation}
-            className="font-mono text-[10px] tracking-[0.12em] transition-colors duration-200 hover:opacity-100"
-            style={{ color: "var(--color-text-secondary)", opacity: 0.5 }}
-          >
-            {missions.github}
-          </a>
+          {project.github && (
+            <a
+              href={project.github}
+              target="_blank"
+              rel="noreferrer"
+              onClick={stopPropagation}
+              className="font-mono text-[10px] tracking-[0.12em] transition-colors duration-200 hover:opacity-100"
+              style={{ color: "var(--color-text-secondary)", opacity: 0.5 }}
+            >
+              {missions.github}
+            </a>
+          )}
           <span
-            className="font-mono text-[11px] tracking-[0.12em] flex items-center gap-1.5 transition-colors duration-300"
+            className="ml-auto font-mono text-[11px] tracking-[0.12em] flex items-center gap-1.5 transition-colors duration-300"
             style={{ color: "var(--color-text-secondary)", opacity: 0.5 }}
           >
             <span className="group-hover:text-[var(--color-secondary)] group-hover:opacity-100 transition-all duration-300">
