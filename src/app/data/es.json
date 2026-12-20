@@ -44,39 +44,6 @@
       "status": "active",
       "images": [],
       "logo": ""
-    },
-    {
-      "id": 1,
-      "title": "Sitio Web para Empresa de Turismo",
-      "description": "Desarrollé un sitio web responsivo utilizando Next.js, TypeScript y Firebase, con enfoque en SEO y rendimiento.",
-      "technologies": ["Next.js", "TypeScript", "Firebase"],
-      "link": "#",
-      "github": "https://github.com/Leiner117",
-      "status": "complete",
-      "images": [],
-      "logo": ""
-    },
-    {
-      "id": 2,
-      "title": "Plataforma SaaS para Clínicas Médicas",
-      "description": "Contribuí en el desarrollo de una plataforma SaaS para clínicas médicas, implementando Firebase Cloud Functions y optimizando consultas en Firestore para reducir costos.",
-      "technologies": ["React", "Firebase", "TypeScript"],
-      "link": "#",
-      "github": "https://github.com/Leiner117",
-      "status": "active",
-      "images": [],
-      "logo": ""
-    },
-    {
-      "id": 3,
-      "title": "Proyecto de Metaverso",
-      "description": "Colaboré con un equipo multidisciplinario en la creación de un metaverso para el TEC, desarrollando scripts en C# para audio espacial, movimiento de jugadores y sincronización multijugador.",
-      "technologies": ["Unity", "C#", "Unity Game Services"],
-      "link": "#",
-      "github": "https://github.com/Leiner117",
-      "status": "active",
-      "images": [],
-      "logo": ""
     }
   ],
   "experience": [
