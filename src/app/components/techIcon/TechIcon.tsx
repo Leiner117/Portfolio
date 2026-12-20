@@ -38,6 +38,8 @@ import {
   SiOpenai,
   SiGooglecloud,
   SiAzuredevops,
+  SiSupabase,
+  SiCapacitor,
 } from "react-icons/si";
 import { PiFileSql } from "react-icons/pi";
 
@@ -134,6 +136,8 @@ const TechIcon: React.FC<Props> = ({
     mongodb: <SiMongodb {...commonProps} />,
     jupyter: <SiJupyter {...commonProps} />,
     tensorflow: <SiTensorflow {...commonProps} />,
+    supabase: <SiSupabase {...commonProps} />,
+    capacitor: <SiCapacitor {...commonProps} />,
     firebase: <SiFirebase {...commonProps} />,
     firestore: <SiFirebase {...commonProps} />,
     functions: <SiFirebase {...commonProps} />,

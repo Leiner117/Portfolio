@@ -160,15 +160,17 @@ const MissionModal: React.FC<MissionModalProps> = ({ project, index, onClose }) 
           {/* Links */}
           <div className="w-full h-px mb-5" style={{ background: "var(--color-border)" }} />
           <div className="flex gap-3">
-            <a
-              href={project.github}
-              target="_blank"
-              rel="noreferrer"
-              className="font-mono text-[11px] px-4 py-2 transition-all duration-200 tracking-[0.1em] hover:opacity-100"
-              style={{ color: "var(--color-text-secondary)", border: "1px solid var(--color-border)", opacity: 0.6 }}
-            >
-              {missions.github} →
-            </a>
+            {project.github && (
+              <a
+                href={project.github}
+                target="_blank"
+                rel="noreferrer"
+                className="font-mono text-[11px] px-4 py-2 transition-all duration-200 tracking-[0.1em] hover:opacity-100"
+                style={{ color: "var(--color-text-secondary)", border: "1px solid var(--color-border)", opacity: 0.6 }}
+              >
+                {missions.github} →
+              </a>
+            )}
             {project.link !== "#" && (
               <a
                 href={project.link}
