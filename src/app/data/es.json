@@ -31,7 +31,7 @@
       "link": "https://aurum.leineralvarado.dev",
       "github": "https://github.com/Leiner117/Aurum",
       "status": "active",
-      "images": [],
+      "images": ["/projects/aurum/login.jpg"],
       "logo": ""
     },
     {
@@ -42,7 +42,7 @@
       "link": "https://www.vanetours.com",
       "github": "",
       "status": "active",
-      "images": [],
+      "images": ["/projects/vanetours/home.jpg", "/projects/vanetours/tours.jpg", "/projects/vanetours/tour-detail.jpg", "/projects/vanetours/gallery.jpg"],
       "logo": ""
     }
   ],
